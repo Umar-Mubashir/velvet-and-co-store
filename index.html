@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Velvet & Co — considered pieces for everyday elegance.">
+  <title>Velvet & Co — Everyday, elevated.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little something special, arriving soon · Karachi, Pakistan</div>
+  <header class="site-header">
+    <a class="wordmark" href="#">VELVET <span>&</span> CO.</a>
+    <nav><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#footer">Contact</a></nav>
+    <button class="cart-trigger" id="openCart" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE LITTLE DETAILS MATTER</p>
+        <h1>Everyday,<br><em>elevated.</em></h1>
+        <p class="hero-text">Thoughtfully chosen pieces that make getting dressed feel like you.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Minimal warm-toned jewellery still life">
+        <div class="art-circle"></div><div class="art-line"></div>
+        <div class="art-caption">A STUDY IN<br>SUBTLE BEAUTY</div>
+      </div>
+    </section>
+
+    <section class="intro" id="story">
+      <p class="eyebrow">A NOTE FROM VELVET & CO.</p>
+      <h2>Not more. Just <em>better.</em></h2>
+      <p>Pieces selected to bring a little polish to the everyday. Discover your next favourite.</p>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE EDIT</p><h2>Shop the collection</h2></div><span class="muted">A considered selection</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="All">All pieces</button>
+        <button class="filter" data-filter="Earrings">Earrings</button>
+        <button class="filter" data-filter="Necklaces">Necklaces</button>
+        <button class="filter" data-filter="Bracelets">Bracelets</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow">STAY IN THE LOOP</p>
+      <h2>Good things are<br><em>worth the wait.</em></h2>
+      <p>Follow along for new arrivals, little updates and the occasional surprise.</p>
+      <a class="button button-light" href="https://www.instagram.com/velvetandco.pk/" target="_blank" rel="noreferrer">Find us on Instagram ↗</a>
+    </section>
+  </main>
+
+  <footer id="footer"><a class="wordmark" href="#">VELVET <span>&</span> CO.</a><p>Considered pieces. Everyday elegance.</p><div class="footer-links"><a href="https://www.instagram.com/velvetandco.pk/" target="_blank" rel="noreferrer">Instagram</a><a href="mailto:hello@velvetandco.pk">Email</a></div><small>© <span id="year"></span> Velvet & Co. All rights reserved.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head"><h2>Your bag</h2><button id="closeCart" aria-label="Close bag">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for something lovely.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">Rs 0</strong></div><button class="button button-dark full" id="checkoutButton">Continue to checkout</button><p class="tiny">Delivery charges will be confirmed with your order.</p></div>
+  </aside>
+
+  <dialog id="checkoutDialog">
+    <form id="checkoutForm" class="checkout-form">
+      <div class="drawer-head"><h2>Complete your order</h2><button type="button" id="closeCheckout" aria-label="Close checkout">✕</button></div>
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Phone number<input name="phone" required autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+      <label>Delivery address<textarea name="address" rows="3" required></textarea></label>
+      <label>City<input name="city" required value="Karachi"></label>
+      <label>Payment method<select name="payment" required><option value="Cash on Delivery">Cash on Delivery</option><option value="Online payment (arrange confirmation)">Online payment</option></select></label>
+      <button class="button button-dark full" type="submit">Place order via WhatsApp</button>
+      <p class="tiny">Your order details will be sent to Velvet & Co on WhatsApp. Online payment is confirmed separately before dispatch.</p>
+    </form>
+  </dialog>
+  <script src="store.js"></script>
+</body>
+</html>
